@@ -29,6 +29,8 @@ npm run build
 
 Both commands then show up in Raycast's search. To update later, run `git pull` and `npm run build` again from the same folder.
 
+Node.js and npm are only needed for these steps. The build copies the extension into Raycast's own extensions folder, and Raycast runs it with the Node.js that comes with it, so nothing keeps running in a terminal. Once Shh Links is in the Store, it installs from Raycast in one click, with no Node.js, npm or Git.
+
 ### Assign a hotkey
 
 The commands are most useful on a hotkey, **Paste Clipboard Without Embed** above all: copy a link, press the hotkey in Discord, done.
